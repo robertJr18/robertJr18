@@ -1,5 +1,3 @@
-README
- · MD
 <div align="center">
  
 ## 💼 ¿Necesitas uno de mis servicios?
